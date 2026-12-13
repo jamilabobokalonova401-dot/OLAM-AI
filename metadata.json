@@ -1,0 +1,6 @@
+{
+  "name": "OLAM AI",
+  "description": "OLAM AI — O‘zbek tilidagi sun’iy intellekt ta’lim platformasi: AI yordamchi, dasturlash maktabi, kod yordamchisi va ijodiy studiya.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
